@@ -59,7 +59,7 @@ Right now I'm working from **beginner toward professional** in:
 |------|--------|-------------------|
 | `roblox-lua-starter-lab` | 🚧 Building | Lua fundamentals, UI, data stores |
 | `ue5-blueprint-lab` | 📋 Planned | Blueprints, player controllers, interaction |
-| `ai-automation-playground` | 📋 Planned | Python + n8n agent workflows |
+| `ai-automation-playground` | 🚧 Building | Python + n8n agent workflows |
 | `streaming-setup-toolkit` | 📋 Planned | Overlays, checklists, OBS/StreamLabs config |
 | `vr-prototype-lab` | 📋 Planned | Meta Quest interaction prototypes |
 
